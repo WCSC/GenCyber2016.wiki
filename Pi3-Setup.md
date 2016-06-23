@@ -1,8 +1,12 @@
-![](http://imgur.com/r1xdDgg)
+                                                 ![](https://i.imgur.com/r1xdDgg.png)
 
 
 
-![](http://imgur.com/JYJVR1Z)
+
+
+
+
+
 1. Make sure you have all the equipment needed. You should have a power supply. The Raspberry Pi3 and an SD card with a Raspberry on it.
 
 2. Next you want to remove the microSD card from the SD card that has the Raspberry logo. Then turn over the Pi3 and insert the microSD into the slot.
