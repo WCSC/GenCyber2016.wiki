@@ -12,7 +12,7 @@ IRC:
 
 http://quassel-irc.org/downloads
 
-#wcsc | #wcscbinary | #wcsccorp | #defconctf on irc.hackint.org:9999
+/#wcsc | #wcscbinary | #wcsccorp | #defconctf on irc.hackint.org:9999
 
 
 
